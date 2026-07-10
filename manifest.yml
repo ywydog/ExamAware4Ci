@@ -5,7 +5,7 @@ entranceAssembly: "ExamAware2Ci.dll"
 url: https://github.com/ywydog/ExamAware2Ci
 apiVersion: 2.0.0.0
 version: 1.0.0.0
-author: ExamAware
+author: ywydog
 readme: README.md
 repoOwner: ywydog
 repoName: ExamAware2Ci
